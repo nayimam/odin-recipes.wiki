@@ -17,6 +17,6 @@ Then I copied recipes from different websites to add to each page, added images 
 * HTML Boilerplate
 
 
-##Next Steps
+## Next Steps
 As I learn CSS, I may come back to this page and make it look good. For now, I am content with just getting used to file system organization, commits, and basic HTML.
 
